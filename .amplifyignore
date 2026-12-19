@@ -1,0 +1,4 @@
+.claude/
+.aws-sam/
+backend/tests/
+**/__pycache__/
